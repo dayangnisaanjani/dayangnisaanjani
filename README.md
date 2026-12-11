@@ -1,4 +1,3 @@
-## Hi there 👋
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dayangnisaanjani"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=dayangnisaanjani&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/aqua-tank?username=dayangnisaanjani&mode=dark&v=2026-11-11" width="100%" alt="Dayang nisa anjani's repositories as an aquarium" />
@@ -25,5 +24,3 @@
 </picture>
 
 <a href="https://github.com/dayangnisaanjani">GitHub</a>
-
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=dayangnisaanjani">GitSkins</a></sub>
