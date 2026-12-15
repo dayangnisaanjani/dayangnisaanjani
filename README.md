@@ -1,6 +1,6 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dayangnisaanjani"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=dayangnisaanjani&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=dayangnisaanjani&mode=dark&v=2026-11-11" width="100%" alt="Dayang nisa anjani's repositories as an aquarium" />
+ <img src="header.gif" width="100%" alt="Header Dayang Nisa Anjani" />
 </picture></a>
 
 <picture>
