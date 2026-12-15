@@ -3,8 +3,6 @@
   <img src="https://www.gitskins.com/api/section/aqua-tank?username=dayangnisaanjani&mode=dark&v=2026-11-11" width="100%" alt="Dayang nisa anjani's repositories as an aquarium" />
 </picture></a>
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=dayangnisaanjani&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/aqua-about?username=dayangnisaanjani&mode=dark&v=2026-11-11" width="100%" alt="About Dayang nisa anjani: Frontend or full-stack engineer" />
